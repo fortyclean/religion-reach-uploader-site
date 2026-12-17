@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Religion Reach Uploader</title>
+<link rel="icon" href="logo.png">
+<style>
+  :root{--green:#0b3b31;--green2:#12513f;--gold:#c9a227;--ink:#1d2521;--muted:#5b6b64;--line:#dfe6e2;--bg:#f7faf8;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  header{background:var(--green);color:#f2f7f4;padding:36px 20px 32px}
+  .wrap{max-width:760px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand img{width:64px;height:64px;border-radius:50%;background:#fff;padding:2px}
+  .brand h1{margin:0;font-size:24px;letter-spacing:.2px}
+  .brand p{margin:2px 0 0;color:#c9d8d1;font-size:14px}
+  main{padding:32px 20px 48px}
+  h2{font-size:19px;margin:32px 0 8px;color:var(--green)}
+  h2:first-child{margin-top:0}
+  p{margin:0 0 12px}
+  ul{margin:0 0 12px;padding-left:20px}
+  li{margin:0 0 6px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:0 0 16px}
+  .kv{display:grid;grid-template-columns:170px 1fr;gap:6px 14px;font-size:15px}
+  .kv dt{color:var(--muted)}
+  .kv dd{margin:0}
+  a{color:var(--green2)}
+  footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:14px;color:var(--muted)}
+  footer a{margin-right:14px}
+  code{background:#eef4f1;padding:1px 5px;border-radius:4px;font-size:14px}
+  @media (max-width:520px){.kv{grid-template-columns:1fr}.kv dt{margin-top:8px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap brand">
+    <img src="logo.png" alt="Religion Reach logo">
+    <div>
+      <h1>Religion Reach Uploader</h1>
+      <p>A private upload tool for the Religion Reach YouTube channel</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="card">
+    <h2>What this app is</h2>
+    <p>Religion Reach Uploader is a small desktop program that uploads the finished videos of the
+    <strong>Religion Reach</strong> YouTube channel to that same channel. It is built and run by the
+    channel owner for his own channel. It is not a public service and it is not distributed to other people.</p>
+  </div>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ul>
+      <li>The owner signs in with his own Google account and grants one permission:
+      <code>https://www.googleapis.com/auth/youtube.upload</code>, which allows uploading a video to the channel.</li>
+      <li>The app takes a video file that already exists on the owner's computer, adds the title,
+      description and tags the owner wrote, and sends it to the channel through the YouTube Data API.</li>
+      <li>The sign-in token is stored as a file on the owner's own computer. It is not sent to any server
+      of ours, because there is no server.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>What it does not do</h2>
+    <ul>
+      <li>It does not create accounts or let other people sign in.</li>
+      <li>It does not read, collect, store or share anyone else's data.</li>
+      <li>It does not delete videos, change channel settings, read comments, or touch analytics.</li>
+      <li>It does not run advertising, tracking, or analytics of any kind on this website.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Details</h2>
+    <dl class="kv">
+      <dt>App name</dt><dd>Religion Reach Uploader</dd>
+      <dt>Use</dt><dd>Private, single user (the channel owner)</dd>
+      <dt>Google API</dt><dd>YouTube Data API v3</dd>
+      <dt>Permission requested</dt><dd><code>youtube.upload</code></dd>
+      <dt>Channel</dt><dd><a href="https://www.youtube.com/@Religion_Reach">youtube.com/@Religion_Reach</a></dd>
+      <dt>Contact</dt><dd><a href="mailto:elhusseini1988@gmail.com">elhusseini1988@gmail.com</a></dd>
+    </dl>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of service</a>
+    <span>Last updated: 17 December 2026</span>
+  </footer>
+
+</div>
+</main>
+</body>
+</html>
